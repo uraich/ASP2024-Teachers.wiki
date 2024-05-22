@@ -11,7 +11,10 @@ Beaucoup d'experiences de physique, sinon tous, inclues
 * des ordinateurs pour l'analyse de données et la visualisation dans une forme graphique
 
 ## L'équipement
-Le cours pour professeurs d’école est limité en temps à juste 7 heures est nous allons utiliser seulement a nombre limité d'équipement:
+Le cours pour professeurs d’école est limité en temps à juste 7 heures est nous allons utiliser seulement un nombre limité d'équipement:
 * Un micro-contrôler ESP32 
 * Le micro-contrôleur possède un adaptateur Bluetooth et un interface WiFi, que nous n'allons pas utiliser pour manque de temps
-* un   
+* un interrupteur bouton, qui simule un signal digital
+* un LED mono-couleur situé sur la carte CPU
+* un potentiomètre simulant un signal analogique
+* une chaîne de 7 LEDs couleur

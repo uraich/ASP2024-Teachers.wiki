@@ -22,3 +22,23 @@ Afin de connecter ces appareils à la carte microcontrôleur, un système de bus
 La photo ci-dessous montre la carte de base avec la carte CPU à gauche et le bouton-poussoir à droite.
 
 ![mounted_backplane.png](images/mounted_backplane.png)
+
+## Le kit microcontrôleur utilisé à l'ASP2022
+Lors de l'édition 2022 de l'École Africaine de Physique, le « petit laboratoire de physique » et « l'atelier IoT » ont été introduits. Au cours de cet atelier, nous n'avions que des capteurs et des actionneurs simulés.
+Un simple bouton-poussoir a été utilisé pour simuler les signaux d’entrée numériques.
+
+![bouton-poussoir](images/push_button.png)
+
+L'ESP32 est doté d'un convertisseur **A**analogique **D**igital **C** (ADC) 12 bits sur la puce et nous avons utilisé un convertisseur 10 k&Omega; potentiomètre linéaire pour démontrer comment lire et convertir des signaux analogiques.
+
+![Potentiomètre linéaire](images/slider.png)
+
+Enfin, nous avons utilisé un anneau LED LoLin RVB (rouge, vert, bleu) avec 7 LED adressables comme simple dispositif d'affichage.
+
+![Anneau LED](images/lolin_led_ring_front.png)
+
+### Le nouvel anneau LED
+Malheureusement la carte LED LoLin RGB n'est plus disponible et nos kits ne peuvent pas être stockés avec ce module. Il est cependant possible de créer un module similaire, en utilisant un anneau LED avec une carte prototype WeMos D1 mini. C'est pas mal de travail et l'adressage des LED est différent. La carte LoLin adresse ses LED dans le sens des aiguilles d'une montre tandis que l'anneau LED le fait dans le sens inverse des aiguilles d'une montre. Avec une [mapping table](Exercises#a-mapping-table), ce problème peut facilement être résolu et les deux versions réagiront de la même manière.
+| vue de face de la carte prototype d'anneau LED | vue arrière de la carte prototype d'anneau LED |
+|:-----------------------------------------:|:--------- ------------------------------------- :|
+| ![carte prototype d'anneau LED](images/led_ring_front_small.png) | ![Prototype d'anneau LED verso](images/led_ring_back_small.png) |

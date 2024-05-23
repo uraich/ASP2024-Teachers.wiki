@@ -55,3 +55,25 @@ Les série de Fibonacci est défini comme suit :
 
 Écrivez un programme qui imprime la série de nombres de Fibonacci pour n=10, n=20, n=30.
 C'est la fin de la première séance d'exercices.
+
+## Exercice sur les modules Python
+### Les modules MicroPython
+Modifiez le programme de boucle de telle sorte que "Hello World!" est imprimé seulement toutes les secondes. Importez le module "time" et mettez le programme en veille pendant 1 seconde après chaque instruction d'impression avec time.sleep(1).
+
+Importez la fonction sin et la valeur de pi depuis le module mathématique
+
+     from math import sin,pi
+
+N'oubliez pas que la fonction sin prend ses valeurs en unités de radians. Les valeurs d'angle pour une période de sin complète seront comprises entre 0 .. 2*pi. Imprimez les angles et les valeurs de sin pour une période sin complète en utilisant 36 valeurs d'angle équidistantes. (x et sin(x)).
+
+Créer et utiliser votre propre fonction
+Créez une fonction sin_deg qui prend les angles en degrés au lieu de radians. Imprimez les angles et les valeurs sin pour 36 valeurs d'angle équidistantes.
+
+Vous pouvez copier/coller le résultat dans une nouvelle fenêtre d'éditeur dans _**thonny**_ et les enregistrer dans un fichier sur le PC. Ensuite, vous pouvez tracer la fonction en utilisant _**gnuplot**_.
+
+* exécuter guplot
+* dans gnuplot entrez :
+
+      plot "your_data_file.dat" with lines
+
+![sin.png](images/gnuplot_sin.png)

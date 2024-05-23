@@ -6,5 +6,6 @@ Connectez votre ESP32 au PC à l'aide du câble USB-C ou micro USB et démarrez 
 
 ## Jouant avec REPL
 * Imprimer "Hello World!"
-* calculez 127,9 * 157,6 * 17,2 /(3,5*2**4), 
+* calculez 127,9 * 157,6 * 17,2 /(3,5*2\*~*4), 
+
 2**4 signifie 2 à la puissance 4, vous pouvez d'abord essayer de calculer par exemple 2**4 séparément et vérifier que vous obtenez le résultat attendu

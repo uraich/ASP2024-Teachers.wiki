@@ -7,4 +7,18 @@ En bas à droite de la photo, vous voyez 2 LEDs. Celui du bas marqué "ON" (à l
 
 Le brochage de la carte CPU ainsi que les noms du mini bus WeMos D1 (voir ci-dessous) sont indiqués sur ce schéma.
 
+![ESP32WROOM pinout](images/esp32_wroom32_pinout.png)  
+
+## Le fond de panier
+En plus de la carte microcontrôleur, nous disposons d'une série de dispositifs externes :
+* un simple interrupteur à bouton-poussoir, simulant les signaux d'entrée numériques
+* un anneau LED RVB
+* un potentiomètre 10 k&Oméga; simulant des signaux analogiques
+
+Afin de connecter ces appareils à la carte microcontrôleur, un système de bus (WeMos D1 mini) est utilisé offrant 3 emplacements pour la carte CPU et 2 cartes externes (shields). Les cartes peuvent également être empilés verticalement, offrant ainsi plus d'emplacements pour les cartes d'extension.
+
 ![tripler base](images/triple_base.png)
+
+La photo ci-dessous montre la carte de base avec la carte CPU à gauche et le bouton-poussoir à droite.
+
+![mounted_backplane.png](images/mounted_backplane.png)

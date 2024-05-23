@@ -20,4 +20,5 @@ Le cours pour professeurs d’école est limité en temps à juste 7 heures est 
 * une chaîne de 7 LEDs couleur
 
 Le problème: Comment utiliser un tel système?
+
 ... et c'est à cela que servent ces pages Wiki.

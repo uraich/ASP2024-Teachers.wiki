@@ -127,7 +127,8 @@ Utilisez la fonction pour mettre en œuvre un programme qui fait clignoter un SO
 
 Améliorez le programme en imprimant l'état uniquement en cas de changement d'état.
 
-**Trop facile?**  Changer l'intensité lumineuse de la LED à l'aide de PWM
+**Trop facile?**  Changer l'intensité lumineuse de la LED à l'aide de PWM.
+
 Écrivez un programme qui augmente linéairement l'intensité lumineuse de la LED programmable par l'utilisateur à l'aide de la modulation de largeur d'impulsion ([PWM](https://docs.micropython.org/en/latest/esp32/quickref.html#pwm-pulse-width-modulation )).
 
 ### Lecture d'un niveau de signal analogique à partir du potentiomètre linéaire

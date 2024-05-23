@@ -3,7 +3,7 @@ Afin de lire les capteurs et de contrôler les actionneurs, il faut écrire des 
 
 ![esp32V1.png](images/esp32V1.png)
 
-En bas à droite de la photo, vous voyez 2 LEDs. Celui du bas marqué "ON" (à l'envers) indique si la carte est alimentée, celui du haut est celui programmable par l'utilisateur. Il y a un bouton poussoir marqué RST, qui réinitialise l'ESP32.
+En bas à droite de la photo, vous voyez 2 LEDs. Celui du bas marqué "ON" (à l'envers) indique si la carte est alimentée, celui du haut est programmable par l'utilisateur. Il y a un bouton poussoir marqué RST, qui réinitialise l'ESP32.
 
 Le brochage de la carte CPU ainsi que les noms du mini bus WeMos D1 (voir ci-dessous) sont indiqués sur ce schéma.
 

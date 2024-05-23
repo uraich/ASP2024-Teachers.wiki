@@ -23,7 +23,7 @@ La photo ci-dessous montre la carte de base avec la carte CPU à gauche et le bo
 
 ![mounted_backplane.png](images/mounted_backplane.png)
 
-## Le kit microcontrôleur utilisé à l'ASP2022
+## Le kit microcontrôleur utilisé pour le programme des professeur à ASP2024
 Lors de l'édition 2022 de l'École Africaine de Physique, le « petit laboratoire de physique » et « l'atelier IoT » ont été introduits. Au cours de cet atelier, nous n'avions que des capteurs et des actionneurs simulés.
 Un simple bouton-poussoir a été utilisé pour simuler les signaux d’entrée numériques.
 

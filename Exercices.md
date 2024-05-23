@@ -18,3 +18,39 @@ Maintenant tapez, dans la fenêtre éditeur:
     print('Hello World!')
 
 Enfin, exécutez le programme en appuyant sur le bouton vert avec le triangle blanc. Vous devriez voir « Hello World ! » imprimé dans la fenêtre du shell. Voici ce que vous devriez obtenir :
+
+![hello world](images/helloWorld.png)
+
+### Un peu d’Arithmétique
+Attribuez 2 valeurs à 2 variables a et b. Calculez la somme, la différence, le produit et la division et imprimez les résultats. Commencez à attribuer des valeurs entières. Essayez la division entière et flottante.
+
+Attribuez ensuite des valeurs flottantes et réessayez.
+
+### Conditions
+Attribuez à nouveau 2 valeurs à 2 variables a et b, a étant plus grand que b . Dans votre programme, vérifiez si a est égal, plus grand ou plus petit que b. Modifiez les valeurs que vous attribuez à a et b, avec b maintenant plus grand que a et réessayez.
+
+Dans les cours, nous avons utilisé les conditions "<" et ">" pour savoir si la valeur de la variable a est plus grande, plus petite ou égale à la valeur de la variable b. Pouvez-vous modifier le programme en utilisant "<" et "!=" pour le savoir ?
+
+Que se passe-t-il si vous testez :
+
+    if a:
+       print("yes")
+    else:
+       print("No")
+
+Essayez ceci avec une variable affecté à zéro et une variable affecté à 7. Qu'en concluez-vous ?
+
+### Boucles
+Écrivez un script qui imprime « Hello World ! » pour toujours. Vous pouvez arrêter le programme avec le bouton rouge STOP.
+
+Écrivez un programme qui affiche « Hello World ! » 7 fois. Faites cela en utilisant une boucle while et dans un deuxième programme, en utilisant une boucle for. Lequel des programmes est le plus élégant ?
+
+Trop facile? Calculer les nombres de Fibonacci
+Les nombres de Fibonacci sont définis comme suit :
+
+    F(0) = 0
+    F(1) = 1
+    F(n) = F(n-1) + F(n-2)
+
+Écrivez un programme qui imprime la série de nombres de Fibonacci pour n=10, n=20, n=30.
+C'est la fin de la première séance d'exercices.

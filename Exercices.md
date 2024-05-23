@@ -46,7 +46,8 @@ Essayez ceci avec une variable affecté à zéro et une variable affecté à 7. 
 Écrivez un programme qui affiche « Hello World ! » 7 fois. Faites cela en utilisant une boucle while et dans un deuxième programme, en utilisant une boucle for. Lequel des programmes est le plus élégant ?
 
 **Trop facile?** Calculer les nombres de Fibonacci
-Les nombres de Fibonacci sont définis comme suit :
+
+Les série de Fibonacci est défini comme suit :
 
     F(0) = 0
     F(1) = 1

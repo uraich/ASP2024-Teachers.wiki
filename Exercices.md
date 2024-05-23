@@ -129,3 +129,10 @@ Améliorez le programme en imprimant l'état uniquement en cas de changement d'�
 
 ### Trop facile? Changer l'intensité lumineuse de la LED à l'aide de PWM
 Écrivez un programme qui augmente linéairement l'intensité lumineuse de la LED programmable par l'utilisateur à l'aide de la modulation de largeur d'impulsion ([PWM](https://docs.micropython.org/en/latest/esp32/quickref.html#pwm-pulse-width-modulation )).
+
+### Lecture d'un niveau de signal analogique à partir du potentiomètre linéaire
+* Lisez la documentation du [pilote ADC](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion) dans le manuel MicroPython
+* Connectez le potentiomètre à la base triple selon le tableau dans [Signaux analogiques] (signaux-analogiques#le-convertisseur-analogique-numérique)
+* Créez un objet ADC et assurez-vous de régler l'atténuateur sur 11 dB
+* Lisez la valeur du potentiomètre toutes les 100 ms et imprimez sa valeur brute de 12 bits
+* Déplacez la glissière et observez les changements de valeur

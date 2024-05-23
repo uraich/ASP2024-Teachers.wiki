@@ -19,6 +19,8 @@ Le cours pour professeurs d’école est limité en temps à juste 7 heures est 
 * un potentiomètre simulant un signal analogique
 * une chaîne de 7 LEDs couleur
 
+Le coût d'un ensemble complet, tel que décrit ci-dessus, est d'environ 13 Euros, frais de port et TVA inclus. Vous pouvez facilement utiliser les appareils pendant 5 ans, ce qui fera baisser le prix par étudiant et par an à 3 Euros. Les capteurs et actionneurs que nous avons ajoutés pour l'édition ASP 2024 (programme étudiants) ajoutent environ 12 US$ supplémentaires au coût. Pour un cursus scolaire ou universitaire complet vous ajouteriez plus de capteurs (p.e capteurs de champ magnétique, capteurs de qualité de l'air, capteurs de lumière, capteur de distance à ultrasons, capteurs de mouvement...) ainsi que de vrais actionneurs comme des relais, des moteurs... qui peuvent augmenter le coût à ~ 50 Euros. Réparti sur 5 ans, cela revient à 10 Euros par étudiant et par an, ce qui reste très raisonnable.
+
 Le problème: Comment utiliser un tel système?
 
 ... et c'est à cela que servent ces pages Wiki.

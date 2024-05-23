@@ -111,3 +111,21 @@ Ainsi, on voit facilement que pour un angle de 30° et 60° la distance parcouru
 
 ![trajectories_V2](images/trajectories_V2.png)
 
+## Exercices sur le LED utilisateur de la carte CPU
+Écrivez un programme qui fait clignoter la LED programmable par l'utilisateur sur la carte CPU à une fréquence de 1 Hz (500 ms allumée, 500 ms éteinte)
+
+Écrivez une fonction qui fait clignoter la LED une fois avec un délai passé en paramètre :
+
+     def blink_once (delay) : 
+
+Testez la fonction avec un programme principal qui l'appelle avec des délais différents.
+
+Utilisez la fonction pour mettre en œuvre un programme qui fait clignoter un SOS : 3 impulsions courtes, suivies de 3 impulsions longues, suivies de 3 impulsions courtes, suivies d'une pause de 2 s. Vous pouvez utiliser un délai de 200 ms pour les impulsions courtes et de 700 ms pour les impulsions longues.
+
+### Lecture du bouton poussoir
+Écrire un programme qui lit l'état du bouton poussoir toutes les 100 ms et imprime son état (enfoncé ou relâché)
+
+Améliorez le programme en imprimant l'état uniquement en cas de changement d'état.
+
+### Trop facile? Changer l'intensité lumineuse de la LED à l'aide de PWM
+Écrivez un programme qui augmente linéairement l'intensité lumineuse de la LED programmable par l'utilisateur à l'aide de la modulation de largeur d'impulsion ([PWM](https://docs.micropython.org/en/latest/esp32/quickref.html#pwm-pulse-width-modulation )).

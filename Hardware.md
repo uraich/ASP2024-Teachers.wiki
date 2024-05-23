@@ -39,6 +39,7 @@ Enfin, nous avons utilisé un anneau LED LoLin RVB (rouge, vert, bleu) avec 7 LE
 
 ### Le nouvel anneau LED
 Malheureusement la carte LED LoLin RGB n'est plus disponible et nos kits ne peuvent pas être stockés avec ce module. Il est cependant possible de créer un module similaire, en utilisant un anneau LED avec une carte prototype WeMos D1 mini. C'est pas mal de travail et l'adressage des LED est différent. La carte LoLin adresse ses LED dans le sens des aiguilles d'une montre tandis que l'anneau LED le fait dans le sens inverse des aiguilles d'une montre. Avec une [mapping table](Exercises#a-mapping-table), ce problème peut facilement être résolu et les deux versions réagiront de la même manière.
+
 | vue de face de la carte prototype d'anneau LED | vue arrière de la carte prototype d'anneau LED |
 |:-----------------------------------------:|:--------- ------------------------------------- :|
 | ![carte prototype d'anneau LED](images/led_ring_front_small.png) | ![Prototype d'anneau LED verso](images/led_ring_back_small.png) |

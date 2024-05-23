@@ -109,5 +109,5 @@ Ensuite, nous calculons un nombre fixe de points (par exemple 50) pour chaque pa
 
 Ainsi, on voit facilement que pour un angle de 30° et 60° la distance parcourue est la même. Cela est également vrai pour 10° et 80° ou 20° et 70°.
 
-![trajectoires_V2](images/trajectoires_V2.png)
+![trajectories_V2](images/trajectories_V2.png)
 

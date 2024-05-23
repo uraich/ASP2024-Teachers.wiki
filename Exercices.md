@@ -77,3 +77,37 @@ Vous pouvez copier/coller le résultat dans une nouvelle fenêtre d'éditeur dan
       plot "your_data_file.dat" with lines
 
 ![sin.png](images/gnuplot_sin.png)
+
+### Trop facile? Calculer la parabole de lancement
+Si ce qui précède est trop simple pour vous, vous pouvez essayer de calculer la parabole de lancement. Disons qu'une pierre est lancée à une vitesse de 30 m/s et un angle de 30° par rapport au sol. Calculez la trajectoire de la pierre jusqu'à ce qu'elle touche le sol. Vous pouvez définir une fonction trajectoire, en prenant comme paramètres la vitesse initiale, l'angle et la résolution temporelle pour lesquels vous souhaitez calculer les positions des pierres.
+
+    v_hor = v_initial * cos(angle)
+    v_ver = v_initial * sin(angle)
+    x(t) = v_hor * t
+    y(t) = v_ver * t - 1/2 * g * t**2
+
+De cette façon, vous pouvez facilement calculer les trajectoires pour différents angles et différentes vitesses initiales.
+
+![trajectories](images/trajectories.png)
+
+tp_10 est la trajectoire à 10 degrés.
+
+tp_45 est la trajectoire à 45 degrés.
+
+Le tracé est effectué comme décrit ci-dessus. Lorsque vous tracez plusieurs fichiers de données, utilisez
+
+     replot "data_file.dat" with lines
+
+afin d'éviter de supprimer le tracé précédent.
+
+### Améliorer le programme
+Ce programme peut encore être amélioré en traçant le même nombre de points pour chaque parabole. Pour y parvenir, nous pouvons d’abord calculer la durée totale du vol jusqu’à ce que l’objet touche à nouveau le sol :
+
+     vt = 1/2*g*t**2, v => 1/2*g*t, t= 2*v/g
+
+Ensuite, nous calculons un nombre fixe de points (par exemple 50) pour chaque parabole dans une boucle for.
+
+Ainsi, on voit facilement que pour un angle de 30° et 60° la distance parcourue est la même. Cela est également vrai pour 10° et 80° ou 20° et 70°.
+
+![trajectoires_V2](images/trajectoires_V2.png)
+

@@ -18,3 +18,6 @@ Le cours pour professeurs d’école est limité en temps à juste 7 heures est 
 * un LED mono-couleur situé sur la carte CPU
 * un potentiomètre simulant un signal analogique
 * une chaîne de 7 LEDs couleur
+
+Le problème: Comment utiliser un tel système?
+... et c'est à cela que servent ces pages Wiki.

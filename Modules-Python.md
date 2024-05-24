@@ -36,3 +36,11 @@ Imaginez que vous souhaitiez créer une fonction sin qui prend les angles en deg
     def sin_deg(degrees):
         rad = radians(degrees)
         return sin(rad)
+
+Nous pouvons appeler cette fonction comme suit :
+
+    angle = 30              # utiliser 30 degrés comme valeur de paramètre
+    result = sin_deg(angle) # calcule le sin de l'angle en degrés, en utilisant notre propre fonction sin_deg
+    print("sin(",angle,") = ",result)
+
+## Tracer une fonction

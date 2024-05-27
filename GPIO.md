@@ -13,6 +13,12 @@ La connexion des signaux d'entrée ou de sortie numériques s'effectue via des b
 La carte de base et l'arrière de la carte CPU ressemblent à ceci (les broches du CPU ESP32 sont reflétées par rapport à la carte de base) :
 
 | La carte triple base 	| Face arrière de la carte  ESP32 CPU|
+
+Le schéma de circuit pour la connexion du bouton-poussoir à la ligne GPIO ESP32 devrait ressembler à ceci :
+
+![switch](images/switch.png)
+
+
 |:---------------------:|:-------------------------------:|
 | ![triple base](images/tripleBase.png) | ![esp32 back](images/esp32_back.png) |
 
@@ -58,3 +64,19 @@ Alors que pour les exercices précédents ainsi que pour la programmation de la 
 | Bouton poussoir face avant | Bouton poussoir face arrière |
 |:-----------------:|:----------------:|
 | ![push button front](images/push_button.png) | ![push button back](images/push_button_back.png) |
+
+Vous pouvez cependant constater qu'il n'y a pas de résistance (pull-up) sur la carte du bouton-poussoir. En fait, nous pouvons connecter une telle résistance pull-up par programme sur la ligne GPIO ESP32. 
+
+Voici un script qui lit l'état du bouton-poussoir toutes les 100 ms et imprime le résultat :
+
+    from machine import Pin
+    from time import sleep_ms
+
+    pb = Pin(17, Pin.IN, Pin.Pin.PULL_UP)   # configurer la ligne 17 en entrée avec pull-up
+    while True:
+        if pb.value() :                     # si on lit un état haut, le switch n'est pas enfoncé
+            print("Push button is released")
+        else:
+            print("Push button is pressed")
+        sleep_ms(100)
+

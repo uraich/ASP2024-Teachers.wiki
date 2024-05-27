@@ -4,7 +4,7 @@
 * [Python de Base] [basicPython]
 * [Python Modules] [modules]
 * [Lignes GPIO] [gpio]
-* [Signaux Analogiques] [analogueSignals]
+* [Signaux Analogiques] 
 * [NeoPixel WS2812] [neopixel]
 * [Projet Potentiomètre et  NeoPixel] [neopixelProject]
 * [Feuille d'Exercice] [exerciseSheet]

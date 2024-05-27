@@ -33,3 +33,21 @@ Dans le tableau ci-dessus, les numéros IO correspondent aux numéros GPIO. Comm
 
 ## Accès à la LED programmable par l'utilisateur
 Afin de comprendre comment accéder à la ligne GPIO, nous devons consulter la documentation MicroPython. Sélectionnez Référence rapide pour l'ESP32 et recherchez [Pins and GPIO](https://docs.micropython.org/en/latest/esp32/quickref.html#pins-and-gpio).
+
+Le schéma de principe de la connexion des LED ressemble à ceci :
+
+![LED circuit](images/led.png)
+
+Lorsque le niveau de sortie sur GPIO 2 est à la masse, alors il n'y a aucune tension aux bornes de la LED et de la résistance. La LED est éteinte. Si GPIO 2 est à un niveau élevé, alors il y a une tension de 3,3 V aux bornes de la LED et la résistance et la LED s'allument. La résistance de 330 Ω limite le courant traversant la LED à 10 mA.
+
+    from machine import Pin
+    from time import sleep
+    led = Pin(2,Pin.OUT) # la led est connectée au GPIO 2 et c'est une ligne de sortie
+    led.on()             # allume la LED
+    sleep(2)             # la garde allumé pendant 2 s
+    led.off()            # et l'éteint à nouveau.
+
+Au lieu des fonctions on() et off(), vous pouvez également utiliser
+
+    led.value(1)         # switches the LED on
+    led.value(0)         # switches it off

@@ -5,7 +5,7 @@ Jusqu'à présent, tous les programmes que nous avons écrits peuvent être exé
 
     python3 nom_de_votre_programme.py
 
-S'il vous plaît, essayez-le.
+Essayez-le, s.v.p.
 
 ## Accéder au hardware
 La connexion des signaux d'entrée ou de sortie numériques s'effectue via des broches d'entrée-sortie à usage général (GPIO). Ces broches peuvent être programmées pour émettre (contrôler) un niveau de signal ou pour entrer (acquérir) un niveau de signal.

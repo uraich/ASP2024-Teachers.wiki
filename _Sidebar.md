@@ -11,7 +11,7 @@
 
 [home]: https://github.com/uraich/ASP2024-Teachers/wiki
 [hardware]: https://github.com/uraich/ASP2024-Teachers/wiki/Hardware
-[basicPython]: https://github.com/uraich/ASP2024-Teachers/wiki/Python-Basique
+[basicPython]: https://github.com/uraich/ASP2024-Teachers/wiki/Python-de-Base
 [modules]: https://github.com/uraich/ASP2024-Teachers/wiki/Modules-Python
 [gpio]: https://github.com/uraich/ASP2024-Teachers/wiki/GPIO
 [analogueSignals]: https://github.com/uraich/ASP2024/wiki/Analogue-Signals

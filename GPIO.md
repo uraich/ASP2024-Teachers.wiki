@@ -28,3 +28,8 @@ Comme vous pouvez le voir, les broches de la carte triple base sont marquées co
 | D7 |	IO23	| D4 |	IO16 |  
 | D8 |	IO5	| GND |	GND |  
 | 3V3 |	3.3V	| 5V |	VCC |
+
+Dans le tableau ci-dessus, les numéros IO correspondent aux numéros GPIO. Comme vous pouvez le constater, 10 lignes GPIO de ce type sont à votre disposition. La plupart de ces lignes peuvent être réaffectées à différentes fonctions. Ils peuvent être utilisés comme ligne série (3 ports série) comme ports I2C (2 interfaces hardware) ou comme ports SPI ou mappés sur des convertisseurs analogique-numérique (ADC) ou numérique-analogique (DAC). Au cours du cours, nous verrons comment reprogrammer le GPIO 36 (SVP) pour utiliser l'ADC. Le CPU dispose d'une LED programmable par l'utilisateur connectée au GPIO 2.
+
+## Accès à la LED programmable par l'utilisateur
+Afin de comprendre comment accéder à la ligne GPIO, nous devons consulter la documentation MicroPython. Sélectionnez Référence rapide pour l'ESP32 et recherchez [Pins and GPIO](https://docs.micropython.org/en/latest/esp32/quickref.html#pins-and-gpio).

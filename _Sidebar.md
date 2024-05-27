@@ -7,7 +7,7 @@
 * [Signaux Analogiques] [analogique]
 * [NeoPixel WS2812] [neopixel]
 * [Projet Potentiomètre et NeoPixel] [projetNeopixel]
-* [Feuille d'Exercice] [Exercices]
+* [Feuille d'Exercice] [exercices]
 
 [home]: https://github.com/uraich/ASP2024-Teachers/wiki
 [hardware]: https://github.com/uraich/ASP2024-Teachers/wiki/Hardware
@@ -17,4 +17,4 @@
 [analogique]: https://github.com/uraich/ASP2024-Teachers/wiki/Signaux-Analogiques
 [neopixel]: https://github.com/uraich/ASP2024-Teachers/wiki/NeoPixel
 [neopixelProject]: https://github.com/uraich/ASP2024-Teachers/wiki/Projet-Potentiomètre-et-NeoPixel]
-[exerciseSheet]: https://github.com/uraich/ASP2024-Teachers/wiki/Exercices
+[exercices]: https://github.com/uraich/ASP2024-Teachers/wiki/Exercices

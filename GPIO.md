@@ -13,12 +13,6 @@ La connexion des signaux d'entrée ou de sortie numériques s'effectue via des b
 La carte de base et l'arrière de la carte CPU ressemblent à ceci (les broches du CPU ESP32 sont reflétées par rapport à la carte de base) :
 
 | La carte triple base 	| Face arrière de la carte  ESP32 CPU|
-
-Le schéma de circuit pour la connexion du bouton-poussoir à la ligne GPIO ESP32 devrait ressembler à ceci :
-
-![switch](images/switch.png)
-
-
 |:---------------------:|:-------------------------------:|
 | ![triple base](images/tripleBase.png) | ![esp32 back](images/esp32_back.png) |
 

@@ -15,6 +15,6 @@
 [modules]: https://github.com/uraich/ASP2024-Teachers/wiki/Modules-Python
 [gpio]: https://github.com/uraich/ASP2024-Teachers/wiki/GPIO
 [analogique]: https://github.com/uraich/ASP2024-Teachers/wiki/Signaux-Analogiques
-[projetNeopixel]: https://github.com/uraich/ASP2024-Teachers/wiki/NeoPixel
-[neopixelProject]: https://github.com/uraich/ASP2024-Teachers/wiki/Projet-Potentiomètre-et-NeoPixel]
+[neopixel]: https://github.com/uraich/ASP2024-Teachers/wiki/NeoPixel
+[ProjetNeopixel]: https://github.com/uraich/ASP2024-Teachers/wiki/Projet-Potentiomètre-et-NeoPixel]
 [exercices]: https://github.com/uraich/ASP2024-Teachers/wiki/Exercices

@@ -15,3 +15,16 @@ La carte de base et l'arrière de la carte CPU ressemblent à ceci (les broches 
 | La carte triple base 	| Face arrière de la carte  ESP32 CPU|
 |:---------------------:|:-------------------------------:|
 | ![triple base](images/tripleBase.png) | ![esp32 back](images/esp32_back.png) |
+
+Comme vous pouvez le voir, les broches de la carte triple base sont marquées comme celles de la carte ESP32 CPU. Veuillez noter que les broches de la carte CPU sont en miroir.
+
+| Colonne de gauche sur triple base | Colonne de gauche sur la carte CPU (GPIO) | Colonne de droite sur triple base |  Colonne de droite sur la carte CPU (GPIO) |
+|:--------------------------:|:--------------------------------:|:---------------------------:|:--------------------------------:|
+| RST |  (Reset) |	RST |	Tx |	TXD |
+| A0  | (ADC)	 | SVP (IO36) |	Rx |	RXD |
+| D0 | IO26	 | D1 |	IO22 |
+| D5 |	IO18	 | D2 |	IO21 |
+| D5 |	IO19	 | D3 |	IO17 |
+| D7 |	IO23	| D4 |	IO16 |  
+| D8 |	IO5	| GND |	GND |  
+| 3V3 |	3.3V	| 5V |	VCC |

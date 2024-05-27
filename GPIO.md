@@ -11,3 +11,7 @@ S'il vous plaît, essayez-le.
 La connexion des signaux d'entrée ou de sortie numériques s'effectue via des broches d'entrée-sortie à usage général (GPIO). Ces broches peuvent être programmées pour émettre (contrôler) un niveau de signal ou pour entrer (acquérir) un niveau de signal.
 
 La carte de base et l'arrière de la carte CPU ressemblent à ceci (les broches du CPU ESP32 sont reflétées par rapport à la carte de base) :
+
+| La carte triple base 	| Face arrière de la carte  ESP32 CPU|
+|:---------------------:|:-------------------------------:|
+| ![triple base](images/tripleBase.png) | ![esp32 back](images/esp32_back.png) |

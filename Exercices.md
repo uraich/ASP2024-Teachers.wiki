@@ -137,3 +137,47 @@ Améliorez le programme en imprimant l'état uniquement en cas de changement d'�
 * Créez un objet ADC et assurez-vous de régler l'atténuateur sur 11 dB
 * Lisez la valeur du potentiomètre toutes les 100 ms et imprimez sa valeur brute de 12 bits
 * Déplacez la glissière et observez les changements de valeur
+
+### Contrôler l'anneau LED couleur
+L'anneau LED se compose de 7 LEDs adressables et cascadables WS2812B. Chaque LED RGB se compose de 3 minuscules LEDs de couleur unique émettant une lumière rouge, verte et bleue. La couleur que vous voyez finalement est le mélange de ces composants de couleur. Le pilote MicroPython pour ce type de LED s'appelle NeoPixel. La couleur est définie comme un tuple avec trois intensités de composantes de couleur de 8 bits. 8 bits signifie que vous pouvez avoir des valeurs comprises entre 0 et 255. Étant donné que les LED sont extrêmement lumineuses, veuillez limiter les valeurs à 0..31.
+
+Écrivez un programme essayant de découvrir à quelle LED physique correspond un numéro de LED. Où sur l'anneau LED se trouve LED0, LED1... ? Pour ce faire, allumez les LED une par une avec uniquement le composant de couleur rouge allumé. Le vert et le bleu sont mis à zéro.
+
+### Une table de relocalisation
+Créez une table de relocalisation _pixelMap_ telle que pixelMap[0] pointe vers la LED supérieure, pixelMap[1] pointe vers la première LED à droite, les LED suivantes sont adressées dans le sens des aiguilles d'une montre et pixelMap[6] pointe vers la LED centrale.
+
+     from neopixel import NeoPixel
+     neopixel = NeoPixel(Pin(26),7)     # ws2812 neopixel est connecté au GPIO 26 et dispose de 7 LEDs
+     pixelMap = [0,5,4,3,2,1,6]         # pixelMap[0] pointe vers la LED physique avec l'adresse 0
+                                        # pixelMap[1] pointe vers la LED physique avec l'adresse 5...
+     neopixel(pixelMap[0]) = (0x1f,0,0) # mettre la LED supérieure au rouge
+
+Bien entendu, la table de relocalisation de l'anneau LED sur la carte prototype sera différente de celle de la carte LoLin d'origine. Passer par le tableau résoudra cependant le problème de l'adressage différent des LED des deux cartes.
+
+* Changez ensuite la couleur et utilisez la relocalisation pour allumer les LEDs dans le sens des aiguilles d'une montre avec la LED du haut en premier et la LED centrale en dernier. Essayez toutes les combinaisons de couleurs (31,0,0), (0,31,0), (0,0,31) mais aussi (31,31,0), (31,0,31)... Quelles couleurs est ce que vous obtenez?
+
+Vous pouvez modifier davantage les couleurs en changeant les valeurs d'intensité. Par exemple : (12,27,5) Jouez en essayant de générer autant de couleurs différentes que vous le souhaitez.
+
+Vous pouvez jeter un œil au petit projet ci-dessous et allumer les LED dans les couleurs requises par le projet.
+
+## Un petit projet
+Dans le cadre d'un petit projet, nous allons combiner la lecture de l'ADC et le contrôle de l'anneau LED RGB. Comme nous l'avons vu, l'ADC délivre des valeurs comprises entre 0 et 4095 (12 bits). On peut diviser cette plage en 7 tranches, correspondant aux 7 LEDs de l'anneau. Pour la tranche la plus basse, la LED supérieure sera allumée. Puis on fait le tour de l'anneau dans le sens des aiguilles d'une montre : la prochaine LED allumée sera à droite de la première. Pour la tranche la plus élevée, la LED du milieu sera allumée.
+
+Dans une première version, écrivez un programme qui imprime le numéro de LED correspondant au niveau du signal sur le curseur. Assurez-vous d'obtenir une valeur comprise entre 0 et 7.
+
+Allumez ensuite la LED que vous avez trouvée avec une seule couleur (par exemple vert)
+
+Très souvent, la couleur indique le niveau du signal : Pour les niveaux de signal faibles, on utilise des couleurs « froides » (bleu, cyan) pour les niveaux plus élevés, nous utilisons des couleurs « chaudes » (magenta, rouge, blanc). La couleur de la LED du haut sera donc bleue, celle de la LED du milieu sera blanche.
+
+Voici la séquence de couleurs :
+
+| numero de LED |	couleur | composants de couleur (r,g,b) |
+|:---------:|:-------:|:------------------------:|	 
+| 1 |	blue |	(0,0,31) |
+| 2 |	cyan |	(0,31,31) |
+| 3 |	green |	trouvez |
+| 4 |	yellow | les autres |
+| 5 |	magenta	| couleurs |
+| 6 |	red |	vous même |
+| 0 |	white |
+	 

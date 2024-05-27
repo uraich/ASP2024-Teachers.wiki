@@ -6,8 +6,8 @@
 * [Lignes GPIO] [gpio]
 * [Signaux Analogiques] [analogique]
 * [NeoPixel WS2812] [neopixel]
-* [Projet Potentiomètre et NeoPixel] [neopixelProject]
-* [Feuille d'Exercice] [exerciseSheet]
+* [Projet Potentiomètre et NeoPixel] [projetNeopixel]
+* [Feuille d'Exercice] [Exercices]
 
 [home]: https://github.com/uraich/ASP2024-Teachers/wiki
 [hardware]: https://github.com/uraich/ASP2024-Teachers/wiki/Hardware

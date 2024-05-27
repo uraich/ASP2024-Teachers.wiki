@@ -51,3 +51,10 @@ Au lieu des fonctions on() et off(), vous pouvez également utiliser
 
     led.value(1)         # switches the LED on
     led.value(0)         # switches it off
+
+## Lire un interrupteur
+Alors que pour les exercices précédents ainsi que pour la programmation de la LED utilisateur nous n'avions besoin que de la carte CPU, le bouton poussoir est situé sur une seconde carte (parfois aussi appelée "shield"). Si vous regardez très très attentivement l'arrière de la carte, vous verrez peut-être qu'il y a un pont entre le point de soudure D3 (GPIO 17) et le point du milieu. Cela signifie que le bouton poussoir est connecté au GPIO 17 par défaut. Couper ce pont et créer un pont de soudure de D1 .. D7 à un point central permet de reconfigurer le bouton poussoir et de l'utiliser sur une ligne GPIO différente.
+
+| Bouton poussoir face avant | Bouton poussoir face arrière |
+|:-----------------:|:----------------:|
+| ![push button front](images/push_button.png) | ![push button back](images/push_button_back.png) |

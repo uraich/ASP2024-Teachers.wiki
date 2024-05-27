@@ -12,7 +12,7 @@ Connectez votre ESP32 au PC à l'aide du câble USB-C ou micro USB et démarrez 
 * Continuez l’expérimentation avec REPL
 
 ### Hello World
-Au lieu de travailler sur la fenêtre shell, nous allons maintenant écrire un script Python (un petit programme). Pour que cela fonctionne, sélectionnez File -> New. Cela créera une fenêtre d'éditeur nommée <untitled>. Enregistrez ce programme vide sur le disque de votre PC. Sélectionnez File -> Save as ..., sélectionnez "This computer", donnez-lui un nom de fichier (par exemple hello.py) et appuyez sur "OK". Le titre de la fenêtre devient hello.py.
+Au lieu de travailler sur la fenêtre shell, nous allons maintenant écrire un script Python (un petit programme). Pour que cela fonctionne, sélectionnez File -> New. Cela créera une fenêtre d'éditeur nommée "untitled". Enregistrez ce programme vide sur le disque de votre PC. Sélectionnez File -> Save as ..., sélectionnez "This computer", donnez-lui un nom de fichier (par exemple hello.py) et appuyez sur "OK". Le titre de la fenêtre devient hello.py.
 Maintenant tapez, dans la fenêtre éditeur:
 
     print('Hello World!')

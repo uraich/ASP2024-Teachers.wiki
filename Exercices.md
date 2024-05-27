@@ -179,5 +179,9 @@ Voici la séquence de couleurs :
 | 4 |	yellow | les autres |
 | 5 |	magenta	| couleurs |
 | 6 |	red |	vous même |
-| 0 |	white |
-	 
+| 0 |	white | |
+
+Lors de l'éclairage de la LED, utilisez la couleur de la table des couleurs.	 
+
+**Trop facile?** Programmer la roue chromatique
+Écrivez un programme qui affiche toutes les couleurs de la roue chromatique sur les LEDs de l'anneau LED RVB. La couleur des LED passera lentement du rouge au jaune en passant par le vert… du magenta au rouge.

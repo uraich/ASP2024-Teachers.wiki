@@ -80,3 +80,4 @@ Voici un script qui lit l'état du bouton-poussoir toutes les 100 ms et imprime 
             print("Push button is pressed")
         sleep_ms(100)
 
+Je pense que nous sommes prêts pour une autre séance d'exercices [sur la programmation GPIO](Exercises#exercises-on-the-user-led-on-the-cpu-card)

@@ -59,6 +59,10 @@ Alors que pour les exercices précédents ainsi que pour la programmation de la 
 |:-----------------:|:----------------:|
 | ![push button front](images/push_button.png) | ![push button back](images/push_button_back.png) |
 
+Le schéma de circuit pour la connexion du bouton-poussoir à la ligne GPIO ESP32 devrait ressembler à ceci :
+
+![switch](images/switch.png)
+
 Vous pouvez cependant constater qu'il n'y a pas de résistance (pull-up) sur la carte du bouton-poussoir. En fait, nous pouvons connecter une telle résistance pull-up par programme sur la ligne GPIO ESP32. 
 
 Voici un script qui lit l'état du bouton-poussoir toutes les 100 ms et imprime le résultat :

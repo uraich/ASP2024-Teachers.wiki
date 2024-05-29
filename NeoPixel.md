@@ -12,7 +12,7 @@ Voici à quoi ressemble la carte :
 |:---------------------------:|:--------------------------:|
 | ![led ring front](images/lolin_led_ring_front.png) | ![LED ring back](images/lolin_ledRingBack.png) |
 
-Malheureusement, LoLin a abandonné de fabriquer l'anneau LED et il ne peut plus être acheté. Cependant, un anneau LED similaire est disponible sans l'interface de bus WeMos D1. Cette carte peut être montée sur une carte prototype pour produire une carte similaire à celle de LoLin. Malheureusement l'adressage des LED est différent. La carte LoLin adresse ses LED dans le sens des aiguilles d'une montre, tandis que l'autre anneau de LED le fait dans le sens inverse des aiguilles d'une montre. Il n'est cependant pas difficile de contourner le problème en utilisant une [table de mappage] (Exercices#a-mapping-table).
+Malheureusement, LoLin a abandonné de fabriquer l'anneau LED et il ne peut plus être acheté. Cependant, un anneau LED similaire est disponible sans l'interface de bus WeMos D1. Cette carte peut être montée sur une carte prototype pour produire une carte similaire à celle de LoLin. Malheureusement l'adressage des LED est différent. La carte LoLin adresse ses LED dans le sens des aiguilles d'une montre, tandis que l'autre anneau de LED le fait dans le sens inverse des aiguilles d'une montre. Il n'est cependant pas difficile de contourner le problème en utilisant une [table de mappage] (Exercices#une-table-de-relocalisation).
 
 L'anneau LED monté sur la carte prototype ressemble à ceci :
 

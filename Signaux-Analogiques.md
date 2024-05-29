@@ -12,3 +12,9 @@ Potentiomètre	| Triple Base |
 | OTA |	A0 (ADC) GPIO 36 
 | VCC |	3V3 |
 | GND |	GND |
+
+Utilisez les fils Dupont mâle/femelle pour réaliser les connexions.
+
+![slider connections](images/slider_conn.png)
+
+Vous trouverez à nouveau une description du pilote MicroPython dans le [doc MicroPython](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion). L'ADC fonctionne pour une plage de 0 à 1 V uniquement, tandis que le potentiomètre produit des niveaux de signal de 0 à 3,3 V. Un atténuateur de signal permet d'adapter les gammes. Il doit être réglé sur ADC.ATTN_11DB pour notre potentiomètre 0..3.3V.

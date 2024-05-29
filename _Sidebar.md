@@ -1,6 +1,6 @@
 # The IoT workshop at the African School of Physics
 * [Introduction] [home]
-* [Hardware] [hardware]
+* [Matériel] [hardware]
 * [Python de Base] [basicPython]
 * [Python Modules] [modules]
 * [Lignes GPIO] [gpio]

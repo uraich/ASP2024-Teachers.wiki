@@ -79,6 +79,7 @@ Vous pouvez copier/coller le résultat dans une nouvelle fenêtre d'éditeur dan
 ![sin.png](images/gnuplot_sin.png)
 
 **Trop facile?** Calculer la parabole de lancement
+
 Si ce qui précède est trop simple pour vous, vous pouvez essayer de calculer la parabole de lancement. Disons qu'une pierre est lancée à une vitesse de 30 m/s et un angle de 30° par rapport au sol. Calculez la trajectoire de la pierre jusqu'à ce qu'elle touche le sol. Vous pouvez définir une fonction trajectoire, en prenant comme paramètres la vitesse initiale, l'angle et la résolution temporelle pour lesquels vous souhaitez calculer les positions des pierres.
 
     v_hor = v_initial * cos(angle)

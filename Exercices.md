@@ -78,7 +78,7 @@ Vous pouvez copier/coller le résultat dans une nouvelle fenêtre d'éditeur dan
 
 ![sin.png](images/gnuplot_sin.png)
 
-### Trop facile? Calculer la parabole de lancement
+** Trop facile? ** Calculer la parabole de lancement
 Si ce qui précède est trop simple pour vous, vous pouvez essayer de calculer la parabole de lancement. Disons qu'une pierre est lancée à une vitesse de 30 m/s et un angle de 30° par rapport au sol. Calculez la trajectoire de la pierre jusqu'à ce qu'elle touche le sol. Vous pouvez définir une fonction trajectoire, en prenant comme paramètres la vitesse initiale, l'angle et la résolution temporelle pour lesquels vous souhaitez calculer les positions des pierres.
 
     v_hor = v_initial * cos(angle)
@@ -127,7 +127,7 @@ Utilisez la fonction pour mettre en œuvre un programme qui fait clignoter un SO
 
 Améliorez le programme en imprimant l'état uniquement en cas de changement d'état.
 
-**Trop facile?  Changer l'intensité lumineuse de la LED à l'aide de PWM. **
+**Trop facile? ** Changer l'intensité lumineuse de la LED à l'aide de PWM.
 
 Écrivez un programme qui augmente linéairement l'intensité lumineuse de la LED programmable par l'utilisateur à l'aide de la modulation de largeur d'impulsion ([PWM](https://docs.micropython.org/en/latest/esp32/quickref.html#pwm-pulse-width-modulation )).
 
